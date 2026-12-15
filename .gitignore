@@ -1,0 +1,25 @@
+# Ambientes virtuais e cache Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Arquivos brutos grandes de entrada (não versionar CSVs originais > 100 MB)
+data/*.csv
+data/*.json
+
+# Manter README da pasta data e toda a pasta data_app (formato compactado do app)
+!data/README.md
+!data_app/
+!data_app/**
+
+# Arquivos locais de SO/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
